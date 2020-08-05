@@ -8,13 +8,14 @@ cold, empty hearted emotionless sand table robots with enchanting patterns.
 ![Overview image](media/overview.png)
 
 Sandify is a labor of love, but if you'd like to support me financially, I do have a
-`Donation <https://liberapay.com/jeffeb3>`_ system set up. Or just `PayPal <https://www.paypal.me/jeffeb3>`_
+[Donation](https://liberapay.com/jeffeb3) system set up. Or just
+[PayPal](https://www.paypal.me/jeffeb3)
 
 ## Instructions
 
 Part of the fun of Sandify is playing it like you would a xylophone. 
 
-[##Try it out first](https://jeffeb3.github.io/sandify/)
+[Try it out first](https://jeffeb3.github.io/sandify/)
 
 If you're getting stuck, or you'd like to know what all that stuff actually does, then head over to
 the [Detailed Instructions](instructions.md)
