@@ -56,7 +56,7 @@ Tracks are a bit abstract, so we draw a green line indicating where the track is
 that you can control where the center of the shape is, and how it moves around each loop. The rest
 of the shape drawing is then based on the location of the track during that loop.
 
-![track gif](media/trains.gif)
+![track gif](media/asdf.gif)
 
 ### Machine
 
