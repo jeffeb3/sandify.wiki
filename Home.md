@@ -104,6 +104,40 @@ The export button opens the export dialog.
 The export options will be kept from session to session (mostly) to save you from having to putting
 in the same options over and over.
 
+#### Export variables
+
+We have a few keywords that might be helpful in the export pre and post script sections. If we find
+these in curly braces, we will replace them with the calculated value:
+
+ex: `G1 X{startx} Y{starty}` will be replaced with `G1 X100 Y200` if the first point is 100,200.
+
+startx, starty: The first point in the pattern
+
+endx, endy: The last point in the pattern
+
+minx, miny: The smallest x and the smallest y (these probably won't be from the same point).
+
+maxx, maxy: The largest x and the largest y (these probably won't be from the same point).
+
+#### Pen example
+
+If you have a pen attached to your machine, you might want to use a script like this to set up the
+pen.
+
+Program start code:
+```
+G0 Z10 F300                     ; lift the pen
+G0 X{startx} Y{starty} F1200    ; Go above the starting location
+G0 Z-0.4 F300                   ; Drop the pen to negative 0.4mm
+G1 F1200                        ; set the speed to 20mm/s
+```
+
+Program end code:
+```
+G0 Z10 F300                 ; lift the pen
+G0 X{minx} Y{maxy} F1200    ; Move the pen out of the way
+```
+
 #### Output Types
 
 ##### GCode
