@@ -48,7 +48,7 @@ some really neat patterns. Most basic math functions are available. Currently, t
 provide is `i`, which is the number of the loop (and it is a decimal, so `i` might be 1.5 halfway
 through the second loop).
 
-![functions gif](media/functions.gif)
+[functions gif](media/functions.gif)
 
 ### Tracks
 
