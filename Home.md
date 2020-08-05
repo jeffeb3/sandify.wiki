@@ -1,13 +1,51 @@
-## Developer Info
+# Sandify
 
-Sandify is a community project, and anyone who wants to help can.
+## What is it?
 
-The basics components of Sandify are:
-- Input shapes/designs
-- Filters/safety mechinisms (like the code that limits the patterns to the sizes of the machine).
-- Output formatters
+Sandify is working on a solution to turn your cold, empty hearted, emotionless sand tables into
+cold, empty hearted emotionless sand table robots with enchanting patterns.
 
-Sandify can use a lot of help in these areas:
-- Creating new input designs. You might find something that would be a good design, or you might have an idea and want to implement it, or you might have a fix or improvement to one of the existing designs.
-- Bug finding/testing. With more users, more computers, more scenarios, new problems will arise. Please find these, and report as much as you can as a github issue.
-- Output types/improvements. There are a lot of machines that we don't own (big surprise). Did you do something different to get it to work on your machine? Do you want the output as an image for another project? You can help by sharing use cases and helping develop new outputs.
+![Overview image](media/overview.png)
+
+Sandify is a labor of love, but if you'd like to support me financially, I do have a
+`Donation <https://liberapay.com/jeffeb3>`_ system set up. Or just `PayPal <https://www.paypal.me/jeffeb3>`_
+
+## Instructions
+
+Part of the fun of Sandify is playing it like you would a xylophone. 
+
+[##Try it out first](https://jeffeb3.github.io/sandify/)
+
+If you're getting stuck, or you'd like to know what all that stuff actually does, then head over to
+the [Detailed Instructions](instructions.md)
+
+## Sand Machine
+
+Anything that uses gcode (or thr files) can be used with sandify.  But the machine this was
+designed for is the ZenXY from V1Engineering.com:
+
+ - [ZenXY on V1Engineering.com](http://www.V1Engineering.com/zenxy/)
+ - [ZenXY Thingiverse Page](https://www.thingiverse.com/thing:2477901)
+
+ZenXY was inspired by the awesome Sisyphus Kinetic Art Table by [Sisyphus
+Industries](https://sisyphus-industries.com/), which is also supported.
+
+## Github
+
+Sandify is hosted on github.io
+
+Please post any problems, feature requests or comments in the github issues:
+[Sandify Issue Tracker](https://github.com/jeffeb3/sandify/issues)
+
+Sandify is a community project. We want and need developers:
+[Help Sandify](https://github.com/jeffeb3/sandify/wiki#developer-info)
+
+## License
+
+Sandify is licensed under the MIT license.
+
+Patterns that you create and gcode generated with sandify are not covered
+under the sandify license (they are your work, and are your copyright).
+
+[Sandify License](https://raw.githubusercontent.com/jeffeb3/sandify/master/LICENSE)
+
