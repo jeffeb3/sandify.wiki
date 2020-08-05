@@ -48,7 +48,7 @@ some really neat patterns. Most basic math functions are available. Currently, t
 provide is `i`, which is the number of the loop (and it is a decimal, so `i` might be 1.5 halfway
 through the second loop).
 
-![functions gif](media/track.gif)
+![functions gif](media/functions.gif)
 
 ### Tracks
 
@@ -56,7 +56,7 @@ Tracks are a bit abstract, so we draw a green line indicating where the track is
 that you can control where the center of the shape is, and how it moves around each loop. The rest
 of the shape drawing is then based on the location of the track during that loop.
 
-![track gif](media/track.gif)
+![track gif](media/functions.gif)
 
 ### Machine
 
