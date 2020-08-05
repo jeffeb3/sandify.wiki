@@ -18,7 +18,8 @@ Part of the fun of Sandify is playing it like you would a xylophone.
 [Try it out first](https://jeffeb3.github.io/sandify/)
 
 If you're getting stuck, or you'd like to know what all that stuff actually does, then head over to
-the [Detailed Instructions](instructions.md)
+the [Detailed Instructions](../instructions)
+
 
 ## Sand Machine
 
