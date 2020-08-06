@@ -16,7 +16,8 @@ Sandify is a labor of love, but if you'd like to support me financially, I do ha
 Part of the fun of Sandify is playing it like you would a xylophone. 
 
 [Try it out first](https://sandify.org). The goal is to make it easy to make your first pattern by just clicking and scrolling, finding
-something you like. 
+something you like.
+ 
 Here are some features that you might miss the first time through:
 
 ### Import
