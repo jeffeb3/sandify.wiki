@@ -83,9 +83,9 @@ adding points on the center or perimeter.
 - Force Origin: Force the first or last point to be at one of the corners. This is useful when
 combining gcode outside of sandify, to return the machine to a known location.
 
-Try to minimize perimeter moves: This will abandon the original order of the lines, and instead,
+Try to minimize perimeter moves. This will abandon the original order of the lines, and instead,
 finish the pattern by reducing the amount of time spent around the edges of the table. This can
-change the look of the pattern, because it may not draw the line segments in the same order (and
+also change the look of the pattern, because it may not draw the line segments in the same order (and
 sand can compound like that) but it does move in the exact same line segments, and can save on file
 size and machine time.
 
@@ -164,9 +164,7 @@ Sandify is a community project. If you're interested, join us.
 
 ## License
 
-Sandify is licensed under the MIT license.
-
-Patterns that you create and gcode generated with sandify are not covered
+Sandify is licensed under the MIT license. Patterns that you create and gcode generated with sandify are not covered
 under the sandify license (they are your work, and are your copyright).
 
 [Sandify License](https://raw.githubusercontent.com/jeffeb3/sandify/master/LICENSE)
