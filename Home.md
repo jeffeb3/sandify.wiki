@@ -68,25 +68,19 @@ inside a circle, you can do that with the Polar limits.
 
 Here is a rundown of the options:
 
-Rectangular Machine: A machine with a min and max width and height. 
-
-Polar Machine: A machine with a max radius.
-
-Min/Max X: The minimum and maximum values for the X axis, which is assumed to be the left-right
+- Rectangular Machine: A machine with a min and max width and height. 
+- Polar Machine: A machine with a max radius.
+- Min/Max X: The minimum and maximum values for the X axis, which is assumed to be the left-right
 axis.
-
-Min/Max Y: The minimum and maximum values for the Y axis, which is assumed to be the up-down
+- Min/Max Y: The minimum and maximum values for the Y axis, which is assumed to be the up-down
 axis.
-
-Max Radius: This is the size of the table from the center to the edge of the circle. On a Sisyphus
+- Max Radius: This is the size of the table from the center to the edge of the circle. On a Sisyphus
 table, this is really just a guide, because the pattern will get the output normalized. Patterns
 designed for a 250mm table will just be scaled larger on a 1m table. Setting this to your table
 will help the preview be more accurate.
-
-Start/End point: This helps polar tables start or end patterns at the center or the perimeter by
+- Start/End point: This helps polar tables start or end patterns at the center or the perimeter by
 adding points on the center or perimeter.
-
-Force Origin: Force the first or last point to be at one of the corners. This is useful when
+- Force Origin: Force the first or last point to be at one of the corners. This is useful when
 combining gcode outside of sandify, to return the machine to a known location.
 
 Try to minimize perimeter moves: This will abandon the original order of the lines, and instead,
@@ -97,10 +91,7 @@ size and machine time.
 
 ### Export
 
-The export button opens the export dialog. 
-
-The export options will be kept from session to session (mostly) to save you from having to putting
-in the same options over and over.
+The export button opens the export dialog. The export options will be kept from session to session (mostly) to save you from having to putting in the same options over and over.
 
 #### Export variables
 
@@ -109,13 +100,10 @@ these in curly braces, we will replace them with the calculated value:
 
 ex: `G1 X{startx} Y{starty}` will be replaced with `G1 X100 Y200` if the first point is 100,200.
 
-startx, starty: The first point in the pattern
-
-endx, endy: The last point in the pattern
-
-minx, miny: The smallest x and the smallest y (these probably won't be from the same point).
-
-maxx, maxy: The largest x and the largest y (these probably won't be from the same point).
+- startx, starty: The first point in the pattern
+- endx, endy: The last point in the pattern
+- minx, miny: The smallest x and the smallest y (these probably won't be from the same point).
+- maxx, maxy: The largest x and the largest y (these probably won't be from the same point).
 
 #### Pen example
 
@@ -160,10 +148,8 @@ to see it in action.
 ## Sand Machine
 
 Anything that uses gcode (or thr files) can be used with sandify.  But the machine this was
-designed for is the ZenXY from V1Engineering.com:
-
- - [ZenXY on V1Engineering.com](http://www.V1Engineering.com/zenxy/)
-
+designed for is the [ZenXY on V1Engineering.com](http://www.V1Engineering.com/zenxy/).
+ 
 ZenXY was inspired by the awesome Sisyphus Kinetic Art Table by [Sisyphus
 Industries](https://sisyphus-industries.com/), which is also supported.
 
