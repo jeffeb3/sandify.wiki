@@ -39,6 +39,10 @@ connecting lines go exactly where you want.
 
 Shapes also allow reversing, which will help you avoid clobbering the shapes after they are done.
 
+### Masks
+
+Masks can impose a limit on a layer's boundaries. They can be added only to a new layer, and only from the new layer dialog.
+
 ### Functions
 
 In the Spin and Grow options, you can opt to use a function instead of a constant. This can make
@@ -55,6 +59,28 @@ that you can control where the center of the shape is, and how it moves around e
 of the shape drawing is then based on the location of the track during that loop.
 
 ![track gif](media/asdf.gif)
+
+### Fine Tuning
+
+These features are great at connecting multiple layers into one pattern without clobbering your work. They are a bit rougher around the edges, but they have been very useful for making great multi layer patterns.
+
+These features can be found at the bottom of each layer's settings.
+
+#### Connection to Next Layer
+
+To try to hide connections to the next layer, you could add some "Point" shapes. But if you're really trying to just follow the perimeter, it may be easier to just select "Along perimeter" and let the code wrap around the outside of the table for you.
+
+#### Draw portion of path
+
+Sometimes it is just easier to not draw the entire path. This will let you set up everything about the path, but then just not create the whole path
+
+#### Backtrack at end
+
+When you do want the whole path, but you want to backtrack a little at the end (probably to make connection to the next layer easier), you should use this function.
+
+#### Rotate Starting Point
+
+This will simultaneously change where on the shape you start, along with where you end, so you will create the same shape in general, but it will start and end at a different part of the shape. This is especially helpful on the next shape to try to connect the previous shape in a pleasing way.
 
 ### Machine
 
@@ -138,6 +164,9 @@ draw sandify patterns on the bed.
 Theta Rho is the format for Sisyphus tables. It is a long list of `theta rho`, which is just the
 angle from the center (absolute, accumulating with each rotation), and the normalized distance from
 the center (0,1). This format can be used with the rectangular limits on the machine tab.
+
+The maximum rho value will help to "pull" patterns in from the outside if the machine makes a rho of 1.0
+outside the viewable area.
 
 ##### SVG
 
