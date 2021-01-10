@@ -43,6 +43,8 @@ Shapes also allow reversing, which will help you avoid clobbering the shapes aft
 
 Masks can impose a limit on a layer's boundaries. They can be added only to a new layer, and only from the new layer dialog.
 
+![functions gif](media/mask_pattern.gif)
+
 ### Functions
 
 In the Spin and Grow options, you can opt to use a function instead of a constant. This can make
