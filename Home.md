@@ -5,7 +5,10 @@
 Sandify is working on a solution to turn your cold, empty hearted, emotionless sand tables into
 cold, empty hearted emotionless sand table robots with enchanting patterns.
 
-![Overview image](media/overview.png)
+Click here for an example of using sandify in video format:
+
+[![loom_overview](https://github.com/jeffeb3/sandify/assets/1812882/5aa47d76-6d1f-4b9b-b72a-74cd714e8f89)](https://www.loom.com/share/8edb205549014dda8f4f23c27f86214f?sid=dafa6b3a-9b7d-4c92-a02f-a1c52f3e04b2)
+
 
 Sandify is a labor of love, but if you'd like to support me financially, I do have a
 [Donation](https://github.com/sponsors/jeffeb3) system set up. Or just
