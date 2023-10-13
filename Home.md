@@ -13,17 +13,42 @@ Sandify is a labor of love, but if you'd like to support me financially, I do ha
 
 ## Instructions
 
-Part of the fun of Sandify is playing it like you would a xylophone. 
+Part of the fun of Sandify is playing it like you would a xylophone.
 
 [Try it out first](https://sandify.org). The goal is to make it easy to make your first pattern by just clicking and scrolling, finding
 something you like.
- 
+
 Here are some features that you might miss the first time through:
+
+### New Shape
+
+Each Layer in your pattern starts with a shape. You can change the type of the shape from the Type drop down menu.
+
+![change shape gif](media/shape.gif)
+
+Clicking the `+` button under the layer list will let you create a second layer, after selecting the new shape.
+
+![new layer gif](media/new_layer.gif)
+
+### Add Effects
+
+The basic shapes are just the start though. Effects will be applied to the base shape, and turn them
+into patterns useful for sand drawings.
+
+Try the `Loop` and `Mask` Effects first, and experiment by combining many effects for something unique.
+
+![loop gif](media/loop.gif)
+
+Mask Effects can impose a limit on a layer's boundaries. They can be added to any layer.
+
+![masks gif](media/mask_pattern.gif)
 
 ### Import
 
 You can import thr files or gcode files to use in sandify. Sandify can't lift the pen, so only XY
 moves are considered from gcode files, not Z lifts.
+
+Use the menu and select `File`->`Import...`
 
 ![import gif](media/import.gif)
 
@@ -39,12 +64,6 @@ connecting lines go exactly where you want.
 
 Shapes also allow reversing, which will help you avoid clobbering the shapes after they are done.
 
-### Masks
-
-Masks can impose a limit on a layer's boundaries. They can be added only to a new layer, and only from the new layer dialog.
-
-![functions gif](media/mask_pattern.gif)
-
 ### Functions
 
 In the Spin and Grow options, you can opt to use a function instead of a constant. This can make
@@ -54,35 +73,13 @@ through the second loop).
 
 ![functions gif](media/functions.gif)
 
-### Tracks
-
-Tracks are a bit abstract, so we draw a green line indicating where the track is. The basic idea is
-that you can control where the center of the shape is, and how it moves around each loop. The rest
-of the shape drawing is then based on the location of the track during that loop.
-
-![track gif](media/asdf.gif)
-
 ### Fine Tuning
 
-These features are great at connecting multiple layers into one pattern without clobbering your work. They are a bit rougher around the edges, but they have been very useful for making great multi layer patterns.
+These features are great at connecting multiple layers into one pattern without clobbering your
+work. They are a bit rougher around the edges, but they have been very useful for making great multi
+layer patterns.
 
-These features can be found at the bottom of each layer's settings.
-
-#### Connection to Next Layer
-
-To try to hide connections to the next layer, you could add some "Point" shapes. But if you're really trying to just follow the perimeter, it may be easier to just select "Along perimeter" and let the code wrap around the outside of the table for you.
-
-#### Draw portion of path
-
-Sometimes it is just easier to not draw the entire path. This will let you set up everything about the path, but then just not create the whole path
-
-#### Backtrack at end
-
-When you do want the whole path, but you want to backtrack a little at the end (probably to make connection to the next layer easier), you should use this function.
-
-#### Rotate Starting Point
-
-This will simultaneously change where on the shape you start, along with where you end, so you will create the same shape in general, but it will start and end at a different part of the shape. This is especially helpful on the next shape to try to connect the previous shape in a pleasing way.
+These features can be added to any layer as an effect.
 
 ### Machine
 
@@ -96,7 +93,7 @@ inside a circle, you can do that with the Polar limits.
 
 Here is a rundown of the options:
 
-- Rectangular Machine: A machine with a min and max width and height. 
+- Rectangular Machine: A machine with a min and max width and height.
 - Polar Machine: A machine with a max radius.
 - Min/Max X: The minimum and maximum values for the X axis, which is assumed to be the left-right
 axis.
@@ -119,7 +116,8 @@ size and machine time.
 
 ### Export
 
-The export button opens the export dialog. The export options will be kept from session to session (mostly) to save you from having to putting in the same options over and over.
+The export button opens the export dialog. The export options will be kept from session to session
+(mostly) to save you from having to putting in the same options over and over.
 
 #### Export variables
 
@@ -180,7 +178,7 @@ to see it in action.
 
 Anything that uses gcode (or thr files) can be used with sandify.  But the machine this was
 designed for is the [ZenXY on V1Engineering.com](http://www.V1Engineering.com/zenxy/).
- 
+
 ZenXY was inspired by the awesome Sisyphus Kinetic Art Table by [Sisyphus
 Industries](https://sisyphus-industries.com/), which is also supported.
 
